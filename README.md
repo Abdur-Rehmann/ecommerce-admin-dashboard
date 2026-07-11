@@ -2,8 +2,6 @@
 
 A complete portfolio-ready **eCommerce admin dashboard** built with **Next.js 14, TypeScript, React, and Tailwind CSS**.
 
-This project is designed for Upwork/client proposals where you need to show that you can build a clean, responsive, real-world admin panel for an online store.
-
 ## Features
 
 - Modern admin login screen
